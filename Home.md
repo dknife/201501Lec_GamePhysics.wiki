@@ -10,8 +10,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [강의 0 - 물리기반 모델링의 소개](https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP01_basics.pdf)
 
-[강의 1 - 물리의 기초와 시간 1]
-[강의 2 - 물리의 기초와 시간 2]
+[강의 1,2 - 물리의 기초와 시간]
 (https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP02_Time.pdf)
 
 "강의 3 - 운동학의 개념"
