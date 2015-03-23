@@ -10,21 +10,34 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [강의 0 - 물리기반 모델링의 소개](https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP01_basics.pdf)
 
-[강의 1 - 시간과 애니메이션의 관계] (https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP02_Time.pdf)
+[강의 1 - 물리의 기초와 시간 1]
+[강의 2 - 물리의 기초와 시간 2]
+(https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP02_Time.pdf)
 
-"강의 2 - 물리학의 기초"
 "강의 3 - 운동학의 개념"
+
 "강의 4 - 힘과 운동"
+
 "강의 5 - 동역학의 개념"
+
 "강의 6 - 충돌과 충격량"
+
 "강의 7 - 중간고사"
+
 "강의 8 - 오일러 적분과 입자"
+
 "강의 9 - 입자 충돌 반응"
+
 "강의 A - 2차원 강체 시뮬레이터 1"
+
 "강의 B - 2차원 강체 시뮬레이터 2"
+
 "강의 C - 연결된 객체"
+
 "강의 D - 물리 시뮬레이터의 구현"
+
 "강의 E - 기말고사"
+
 ------------------
 
 실습코드
