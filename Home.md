@@ -8,7 +8,8 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 강의 계획
 
-"강의 0 - 물리기반 모델링의 소개":http://210.110.195.15/attachments/download/140/LecGP01_basics.pdf
+[강의 0 - 물리기반 모델링의 소개](https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP01_basics.pdf)
+
 "강의 1 - 시간과 애니메이션의 관게":http://210.110.195.15/attachments/download/145/LecGP02_Time.pdf
 "강의 2 - 물리학의 기초"
 "강의 3 - 운동학의 개념"
