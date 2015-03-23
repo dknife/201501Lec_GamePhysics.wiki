@@ -43,6 +43,6 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 h3. 실습 1 - 스톱워치를 이용한 시계 구현
 
-!{width:3cm}http://210.110.195.15/attachments/download/135/timerEx.png! 
+![Timer Image](https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_1_1_Timer.png)
 
 [[PBM2015실습1-1|실습 1-1]] 스톱워치를 이용한 시계 구현 
