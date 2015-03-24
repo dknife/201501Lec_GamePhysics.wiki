@@ -39,9 +39,9 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 ------------------
 
-실습코드
+###실습코드
 
-*** 실습 1 - 스톱워치를 이용한 시계 구현
+#### 실습 1 - 스톱워치를 이용한 시계 구현
 
 ![Timer Image](https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_1_1_Timer.png)
 
