@@ -8,7 +8,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [Windows 사용시 필요한 freeglut 다운로드 사이트](http://www.transmissionzero.co.uk/software/freeglut-devel/)
 
-[glut 다운받기]()
+[glut 다운받기](http://210.110.195.15/attachments/download/150/glut.zip)
 
 ### 강의 노트
 
