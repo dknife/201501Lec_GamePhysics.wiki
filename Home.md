@@ -8,6 +8,8 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [Windows 사용시 필요한 freeglut 다운로드 사이트](http://www.transmissionzero.co.uk/software/freeglut-devel/)
 
+[glut 다운받기]()
+
 ### 강의 노트
 
 [강의 0 - 물리기반 모델링의 소개](https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP01_basics.pdf)
