@@ -51,6 +51,8 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [[실습 1-1 스톱워치를 이용한 시계 구현 |PBM2015실습1-1]] 
 
-#### 
+#### 실습 2 
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_1_1_Timer.png width=100>
 
 [[실습 2-1 개선된 스톱워치와 운동학 기반 입자 시뮬레이션 (기본코드)|PBM2015실습2-1]] 
