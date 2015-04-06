@@ -19,7 +19,8 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [강의 3 - 운동학의 개념](https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP03_Kinematics.pdf)
 
-"강의 4 - 힘과 운동"
+[강의 4 - 힘과 운동]
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP04_Forces.pdf)
 
 "강의 5 - 동역학의 개념"
 
