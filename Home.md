@@ -21,7 +21,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP03_Kinematics.pdf)
 
 [강의 4,5 - 힘과 운동 - Chapter 7 and Chapter 3]
-(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP04_Forces.pdf)
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP04_DynamicsSimulation.pdf)
 
 "강의 6 - 충돌과 충격량"
 
