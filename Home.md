@@ -65,6 +65,12 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [[실습 2-3 입자 폭발 시뮬레이션의 Kinematics 기반 구현|PBM2015실습2-3]] 
 
+#### 실습 3
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode2_3_KineExplosion.PNG width=100>
+
+[[실습 3 Dynamics를 이용한 입자 폭발 시뮬레이션|PBM2015실습3-1]] 
+
 -------------------------
 
 #### 숙제 1
