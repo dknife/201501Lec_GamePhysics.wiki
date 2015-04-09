@@ -10,6 +10,9 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [glut 다운받기](http://210.110.195.15/attachments/download/150/glut.zip)
 
+
+[[성적확인|2015_PBM_Scores]]
+
 ### 강의 노트
 
 [강의 0 - 물리기반 모델링의 소개] (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP01_basics.pdf)
