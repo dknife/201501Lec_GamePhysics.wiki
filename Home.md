@@ -69,7 +69,9 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 <img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode3_1_dynamics.PNG width=100>
 
-[[실습 3 Dynamics를 이용한 입자 폭발 시뮬레이션|PBM2015실습3-1]] 
+[[실습 3-1 Dynamics를 이용한 입자 폭발 시뮬레이션|PBM2015실습3-1]] 
+
+[[실습 3-2 바람을 추가한 시뮬레이션|PBM2015실습3-2]] 
 
 -------------------------
 
