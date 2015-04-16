@@ -81,7 +81,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 #### 실습 4
 
-[부력 실습을 위한 기본 프로그램](https://github.com/dknife/201501Lec_GamePhysics/tree/master/GPcode03_01_buoyancy/GPcode03_01_buoyancy)
+[부력 실습을 위한 기본 프로그램](https://github.com/dknife/201501Lec_GamePhysics/tree/master/GPcode03_00_buoyancyBasic/GPcode03_00_buoyancyBasic)
 
 [[실습 4-1 물과 두 종류의 공|PBM2015실습4-1]] 
 
