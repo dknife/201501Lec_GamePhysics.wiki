@@ -87,6 +87,8 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 #### 실습 5
 
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_4_1_2DRigid.PNG width=100>
+
 [[실습 5-1 2차원 강체 시뮬레이션|PBM2015실습5-1]]
 
 #### 숙제 1
