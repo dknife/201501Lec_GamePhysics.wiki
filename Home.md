@@ -82,7 +82,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 <img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_3_1_Buoyancy.PNG width=100>
 
 [[실습 4-1 물과 두 종류의 공|PBM2015실습4-1]] 
-(https://github.com/dknife/201501Lec_GamePhysics/tree/master/GPcode03_01_buoyancy/GPcode03_01_buoyancy)
+
 -------------------------
 
 #### 실습 5
