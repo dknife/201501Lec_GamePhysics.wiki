@@ -28,17 +28,15 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 [강의 4,5 - 힘과 운동 - Chapter 7 and Chapter 3]
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP04_DynamicsSimulation.pdf)
 
-"강의 6 - 충돌과 충격량"
+"강의 6 - 중간고사"
 
-"강의 7 - 중간고사"
+[강의 7,8 - 2차원 강체 시뮬레이터](https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP05_RigidBody2D.pdf)
 
-"강의 8 - 오일러 적분과 입자"
 
-"강의 9 - 입자 충돌 반응"
+"강의 9 - 충돌 관련 기초"
+"강의 A - 입자 충돌 반응"
 
-"강의 A - 2차원 강체 시뮬레이터 1"
-
-"강의 B - 2차원 강체 시뮬레이터 2"
+"강의 B - 강체 충돌 반응"
 
 "강의 C - 연결된 객체"
 
