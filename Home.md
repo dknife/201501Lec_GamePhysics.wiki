@@ -81,11 +81,13 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 <img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/ExCode_3_1_Buoyancy.PNG width=100>
 
-[부력 실습을 위한 기본 프로그램](https://github.com/dknife/201501Lec_GamePhysics/tree/master/GPcode03_00_buoyancyBasic/GPcode03_00_buoyancyBasic)
-
 [[실습 4-1 물과 두 종류의 공|PBM2015실습4-1]] 
 (https://github.com/dknife/201501Lec_GamePhysics/tree/master/GPcode03_01_buoyancy/GPcode03_01_buoyancy)
 -------------------------
+
+#### 실습 5
+
+[[실습 5-1 2차원 강체 시뮬레이션|PBM2015실습5-1]]
 
 #### 숙제 1
 
