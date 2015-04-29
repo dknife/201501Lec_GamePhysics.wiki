@@ -30,8 +30,10 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 "강의 6 - 중간고사"
 
-[강의 7,8 - 2차원 강체 시뮬레이터](https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP05_RigidBody2D.pdf)
+[강의 7,8 - 2차원 강체 시뮬레이터 - Chapter 9](https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP05_RigidBody2D.pdf)
 
+[1부 전체 - 국문 강의 노트]
+()
 
 "강의 9 - 충돌 관련 기초"
 "강의 A - 입자 충돌 반응"
