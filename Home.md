@@ -100,3 +100,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 #### 숙제 2
 
 실습 3-2를 개선하여 사방에 벽을 두어 입자들을 가두고, 키보드 입력에 따라 바람의 방향을 바꾸어 보라. (구현 결과 시연)
+
+#### 숙제 3
+
+실습 5-1의 Hovercraft.h / Hovercraft.cpp의 소스 코드의 의미와 동작 내용에 대해 설명하는 코멘트를 달아 오라.
