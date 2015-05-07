@@ -35,7 +35,9 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 [1부 전체 - 국문 강의 노트]
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP_Part1_Korean.pdf)
 
-"강의 9 - 충돌 관련 기초"
+[강의 9 - 충돌 관련 기초]
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP_Part1_Korean.pdf)
+
 "강의 A - 입자 충돌 반응"
 
 "강의 B - 강체 충돌 반응"
