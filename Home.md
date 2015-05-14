@@ -97,7 +97,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 #### 실습 6
 
-<img src="https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/collision.PNG width=100>
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/collision.PNG width=100>
 
 [[실습 6-1 충돌처리 기본 코드|PBM2015실습6-1]]
 
