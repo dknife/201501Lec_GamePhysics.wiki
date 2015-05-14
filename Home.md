@@ -99,6 +99,9 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [[실습 6-1 충돌처리 기본 코드|PBM2015실습6-1]]
 
+[[실습 6-1 충돌처리 코드|PBM2015실습6-2]]
+
+
 #### 숙제 1
 
 실습 2-2를 개선하여 폭죽처럼 터지는 파티클 효과를 구현하라. (코드 제출)
