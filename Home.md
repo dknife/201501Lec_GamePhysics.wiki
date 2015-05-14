@@ -110,3 +110,8 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 #### 숙제 3
 
 실습 5-1의 Hovercraft.h / Hovercraft.cpp의 소스 코드의 의미와 동작 내용에 대해 설명하는 코멘트를 달아 오라.
+
+#### 숙제 4
+
+실습 6-2의 충돌처리를 개선하여 3차원 용기에 다수의 입자가 쌓이는 시뮬레이션을 해 오라. (소스, 결과 출력)
+ 
