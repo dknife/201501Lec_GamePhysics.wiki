@@ -38,7 +38,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 [강의 9 - 충돌 관련 기초 - Chapter 5]
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP06_CollisionResponseKorean.pdf)
 
-"강의 A - 입자 충돌 반응"
+[강의 A - 스프링 댐퍼 모델 - Chapter 13](https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP07_SpringDamperKorean.pdf)
 
 "강의 B - 강체 충돌 반응"
 
