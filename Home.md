@@ -103,6 +103,11 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [[실습 6-2 충돌처리 코드|PBM2015실습6-2]]
 
+#### 실습 7
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/collision.PNG width=100>
+
+[[실습 7-1 스프링 댐퍼 모델|PBM2015실습7-1]]
 
 #### 숙제 1
 
