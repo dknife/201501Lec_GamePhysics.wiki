@@ -40,7 +40,8 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [강의 A - 스프링 댐퍼 모델 - Chapter 13](https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP07_SpringDamperKorean.pdf)
 
-"강의 B - 강체 충돌 반응"
+[강의 B - 비탄성 충돌 반응 (+ 인력실험) - Chapter 5]
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP08_InelasticCollision.pdf)
 
 "강의 C - 연결된 객체"
 
