@@ -116,6 +116,8 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [[실습 8-1 비탄성 충돌|PBM2015실습8-1]]
 
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/attraction.PNG width=100>
+
 [[실습 8-2 만유인력 실험|PBM2015실습8-2]]
 
 --------------------
