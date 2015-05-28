@@ -116,6 +116,8 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [[실습 8-1 비탄성 충돌|PBM2015실습8-1]]
 
+[[실습 8-2 만유인력 실험|PBM2015실습8-1]]
+
 --------------------
 
 #### 숙제 1
