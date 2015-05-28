@@ -120,6 +120,8 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [[실습 8-2 만유인력 실험|PBM2015실습8-2]]
 
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/prey.PNG width=100>
+
 [[실습 8-3 먹이를 쫓는 파리떼|PBM2015실습8-3]]
 
 --------------------
