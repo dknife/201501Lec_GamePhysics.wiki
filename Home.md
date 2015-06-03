@@ -43,11 +43,9 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 [강의 B - 비탄성 충돌 반응 (+ 인력실험) - Chapter 5]
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP08_InelasticCollision.pdf)
 
-"강의 C - 연결된 객체"
+[강의 C - 당구게임]
 
-"강의 D - 물리 시뮬레이터의 구현"
-
-"강의 E - 기말고사"
+"강의 D - 기말고사"
 
 ------------------
 
