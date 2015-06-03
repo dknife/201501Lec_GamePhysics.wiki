@@ -44,6 +44,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP08_InelasticCollision.pdf)
 
 [강의 C - 당구게임]
+(https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP09_BilliardGame.pdf)
 
 "강의 D - 기말고사"
 
