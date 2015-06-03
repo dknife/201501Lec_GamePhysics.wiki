@@ -30,7 +30,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 "강의 6 - 중간고사"
 
-[강의 7,8 - 2차원 강체 시뮬레이터 - Chapter 9](https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP05_RigidBody2D.pdf)
+[강의 7,8 - 2차원 강체 시뮬레이터 - Chapter 9](https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP05_RigidBody2D.pdf)
 
 [1부 전체 - 국문 강의 노트]
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP_Part1_Korean.pdf)
@@ -44,7 +44,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 (https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP08_InelasticCollision.pdf)
 
 [강의 C - 당구게임]
-(https://github.com/dknife/201501Lec_GamePhysics/blob/master/LectureNotes/LecGP09_BilliardGame.pdf)
+(https://github.com/dknife/201501Lec_GamePhysics/raw/master/LectureNotes/LecGP09_BilliardGame.pdf)
 
 "강의 D - 기말고사"
 
