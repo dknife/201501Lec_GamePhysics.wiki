@@ -123,6 +123,13 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 [[실습 8-3 먹이를 쫓는 파리떼|PBM2015실습8-3]]
 
+#### 실습 9
+
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/prey.PNG width=100>
+
+[[실습 9-1 당구 |PBM2015실습9-1]]
+
+
 --------------------
 
 #### 숙제 1
