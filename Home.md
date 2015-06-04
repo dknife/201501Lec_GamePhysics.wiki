@@ -125,7 +125,7 @@ GitHub Link: https://github.com/dknife/Lecture_GamePhysics
 
 #### 실습 9
 
-<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/prey.PNG width=100>
+<img src=https://github.com/dknife/201501Lec_GamePhysics/blob/master/images/billiards.PNG width=100>
 
 [[실습 9-1 당구 |PBM2015실습9-1]]
 
